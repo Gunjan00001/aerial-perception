@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.env
+.venv
+env/
+venv/
+aerial-perception-venv/
+
+# UAV Reconnaissance Pipeline
+datasets/
+*.pt
+*.onnx
+runs/
